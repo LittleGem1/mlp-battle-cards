@@ -5,7 +5,9 @@
   "description": "MLP Battle Cards, durable player profiles",
   "scripts": {
     "start": "node server.js",
-    "test:profiles": "node tests/test-profiles.js"
+    "test:profiles": "node tests/test-profiles.js",
+    "db:migrate": "node scripts/migrate.js",
+    "db:status": "node scripts/db-status.js"
   },
   "engines": {
     "node": ">=18.17.0"
