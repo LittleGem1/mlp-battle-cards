@@ -71,3 +71,7 @@ Im Projekt liegt bereits `render.yaml`. Repository auf GitHub hochladen, bei Ren
 - eigene Sounds/Musikdateien
 - weitere Animationen für Kartenwurf, Flip und Sieg
 - Spectator-Modus
+
+## Komplettes Coolify-Deployment mit PostgreSQL
+
+Der Branch [`deploy/coolify-postgres`](https://github.com/LittleGem1/mlp-battle-cards/tree/deploy/coolify-postgres) enthält `docker-compose.yml`, `Dockerfile` und SQL-Migrationen. **Frontend (`public/`), Audio, Animationen, Karten, Socket.IO-Backend und PostgreSQL laufen gemeinsam als Compose-Projekt.** Siehe [Coolify-Deployment, Datenmigration und Backup](COOLIFY_DEPLOY.md). Die Deployment-Konfiguration liegt ausschließlich auf dem Coolify-Branch.
