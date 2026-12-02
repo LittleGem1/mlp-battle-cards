@@ -20,6 +20,8 @@ app.get('/little_gem_live.html',(req,res)=>{
   const html=fs.readFileSync(path.join(__dirname,'public/little_gem_match.html'),'utf8');
   res.type('html').send(html.replace('</body>','<script src="/little_gem_match_controller.js?v=gem-impact-20261014"></script></body>'));
 });
+// Container health endpoint. SQL migrations run before this process starts.
+app.get('/healthz',(_req,res)=>res.status(200).type('text/plain').send('ok'));
 app.use(express.static(path.join(__dirname, 'public')));
 
 const accountAttemptLimits = new Map();
